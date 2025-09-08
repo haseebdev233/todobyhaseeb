@@ -1,21 +1,103 @@
-# React + TypeScript + Vite
+Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Todo Application built with React.js and Tailwind CSS.
+This app helps users to manage daily tasks effectively with features like adding, deleting, and marking tasks as complete.
 
-While this project uses React, Vite supports many popular JS frameworks. [See all the supported frameworks](https://vitejs.dev/guide/#scaffolding-your-first-vite-project).
+Features
 
-## Deploy Your Own
+➕ Add new tasks easily
 
-Deploy your own Vite project with Vercel.
+✅ Mark tasks as completed
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vercel/examples/tree/main/framework-boilerplates/vite-react&template=vite-react)
+❌ Delete tasks
 
-_Live Example: https://vite-react-example.vercel.app_
+📱 Fully responsive UI (mobile, tablet, desktop)
 
-### Deploying From Your Terminal
+🎨 Styled with Tailwind CSS and includes smooth transitions/animations
 
-You can deploy your new Vite project with a single command from your terminal using [Vercel CLI](https://vercel.com/download):
+Technologies Used
 
-```shell
-$ vercel
-```
+React.js – Component-based UI
+
+Tailwind CSS – Utility-first styling framework
+
+JavaScript (ES6+)
+
+HTML5 & CSS3
+
+Installation & Usage
+
+Clone the repository
+
+git clone https://github.com/haseebdev233/todo-app.git
+
+
+Navigate into the project folder
+
+cd todo-app
+
+
+Install dependencies
+
+npm install
+
+
+Start the development server
+
+npm run dev
+
+How It Works
+
+Open the app in your browser.
+
+Type your task in the input field and click Add.
+
+You can check off completed tasks or delete them.
+
+All changes update instantly with smooth animations.
+
+Folder Structure
+todo-app/
+│── public/
+│── src/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── Footer.jsx
+│   │   └── TodoList.jsx
+│   ├── App.js
+│   ├── index.css  # Tailwind CSS imports
+│   └── main.jsx
+│── tailwind.config.js
+│── postcss.config.js
+│── package.json
+│── README.md
+
+Tailwind CSS Setup
+
+In case you need to configure Tailwind:
+
+Install Tailwind CSS
+
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+
+
+Add paths in tailwind.config.js:
+
+content: ["./index.html", "./src/**/*.{js,jsx,ts,tsx}"],
+
+
+Import Tailwind in src/index.css:
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+Author
+
+Haseeb Dev
+Full Stack Developer
+
+GitHub: https://github.com/haseebdev233
+
+LinkedIn: www.linkedin.com/in/haseeb-dev-137671381
